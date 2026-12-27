@@ -18,7 +18,7 @@
 
 ```yaml
 name: Goutam Sharma
-role: Flutter Developer
+role: Full Stack Developer
 company: KreativDev
 location: Dhaka, Bangladesh
 focus: [cross-platform apps, pixel-perfect UI, clean architecture]
