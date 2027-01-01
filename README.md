@@ -83,6 +83,37 @@ packages: [snackbar_flutter, circular_progress_with_logo]  # pub.dev
 
 <hr/>
 
+<h3>🚀 OmniServe</h3>
+<p><b>Fast, portable, isolated universal local development environment for Windows</b><br/>Manage PHP, databases, virtual hosts, SSL certs, WordPress installs, and mail catching from one desktop app.</p>
+<p>
+<a href="https://github.com/goutam2597/omniserve-app"><img src="https://img.shields.io/github/stars/goutam2597/omniserve-app?style=flat-square&logo=github&color=181717&label=stars" alt="GitHub stars" /></a>
+<a href="https://github.com/goutam2597/omniserve-app"><img src="https://img.shields.io/badge/Stack-Flutter%20%C2%B7%20Dart-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" /></a>
+<a href="https://github.com/goutam2597/omniserve-app"><img src="https://img.shields.io/github/license/goutam2597/omniserve-app?style=flat-square&color=2ea44f&label=license" alt="license" /></a>
+</p>
+<p><sub>Dart / Flutter &nbsp;·&nbsp; Windows</sub></p>
+
+<hr/>
+
+<h3>📊 AI Ledger (ai_usage_tracker)</h3>
+<p><b>Local AI usage and cost tracker with a live WebSocket dashboard</b><br/>Reads local AI coding-tool logs into SQLite with zero third-party packages — nothing leaves your PC.</p>
+<p>
+<a href="https://github.com/goutam2597/ai_usage_tracker"><img src="https://img.shields.io/github/stars/goutam2597/ai_usage_tracker?style=flat-square&logo=github&color=181717&label=stars" alt="GitHub stars" /></a>
+<a href="https://github.com/goutam2597/ai_usage_tracker"><img src="https://img.shields.io/badge/Stack-Python%20%C2%B7%20SQLite-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
+</p>
+<p><sub>Python &nbsp;·&nbsp; Zero dependencies</sub></p>
+
+<hr/>
+
+<h3>⚡ Watt Deck</h3>
+<p><b>Live Windows PC electricity meter priced with DESCO LT-A residential slabs</b><br/>Real-time watts, taka/hour cost, and daily/weekly/monthly/yearly energy tracking with no pip packages.</p>
+<p>
+<a href="https://github.com/goutam2597/watt-deck"><img src="https://img.shields.io/github/stars/goutam2597/watt-deck?style=flat-square&logo=github&color=181717&label=stars" alt="GitHub stars" /></a>
+<a href="https://github.com/goutam2597/watt-deck"><img src="https://img.shields.io/badge/Stack-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
+</p>
+<p><sub>Python &nbsp;·&nbsp; Windows</sub></p>
+
+<hr/>
+
 <p><sub><b>More projects:</b>
 <a href="https://github.com/goutam2597/mono-lms">mono-lms</a> ·
 <a href="https://github.com/goutam2597/g-panel">g-panel</a> ·
