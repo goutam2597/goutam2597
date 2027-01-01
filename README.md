@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e7d,100:4fc3f7&height=200&section=header&text=Goutam%20Sharma&fontSize=52&fontColor=ffffff&desc=Full%20Stack%20Developer%20%E2%80%A2%20KreativDev&descSize=18&descAlignY=64&animation=fadeIn" alt="Goutam Sharma — Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e7d,100:4fc3f7&height=200&section=header&text=Goutam%20Sharma&fontSize=52&fontColor=ffffff&desc=Full%20Stack%20Developer&descSize=18&descAlignY=64&animation=fadeIn" alt="Goutam Sharma — Full Stack Developer" />
 
 <a href="https://github.com/goutam2597">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=027DFD&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%F0%9F%92%99;I+build+cross-platform+apps+that+ship;Dart+%C2%B7+Flutter+%C2%B7+Firebase+%C2%B7+Laravel;Author+of+2+Dart+packages+on+pub.dev" alt="Typing SVG" />
@@ -19,13 +19,12 @@
 ```yaml
 name: Goutam Sharma
 role: Full Stack Developer
-company: KreativDev
 location: Dhaka, Bangladesh
 focus: [cross-platform apps, pixel-perfect UI, clean architecture]
 packages: [snackbar_flutter, circular_progress_with_logo]  # pub.dev
 ```
 
-- 💙 Full Stack Developer at **KreativDev**, building production-ready apps from design to deployment
+- 💙 Full Stack Developer, building production-ready apps from design to deployment
 - 🔭 Currently working on **MonoPOS** (ERP / POS platform) and **G-Panel** (self-hosted hosting control panel)
 - 📦 Published **2 Dart packages** on pub.dev — [`snackbar_flutter`](https://pub.dev/packages/snackbar_flutter) with 24 pre-built snackbar styles
 - 🌱 Levelling up in **Flutter architecture**, **state management** and **AI-powered app features**
